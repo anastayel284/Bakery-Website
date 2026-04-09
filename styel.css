@@ -1,0 +1,232 @@
+ body{
+   /* width: 100vw; */
+   margin: 0;
+   padding: 0;
+   overflow-x: hidden;
+} 
+a{
+   text-decoration: none;
+   color: white;
+}
+span{
+   font-size: 20px;
+}
+h2{
+   font-size: 24px;
+   color: rgb(132, 91, 38);
+}
+h1{
+   font-size: 40px;
+}
+p{
+   margin-bottom: 20px;
+   font-size: 16px;
+}
+.hero{
+   background: url(./image/hero.jpeg) no-repeat center center;
+   background-size: cover;
+   height: 100%;
+   width: 100%;
+   padding: 0 20px 0;
+   text-align: center;
+}
+.hero p{
+   font-size: 24px;
+}
+.info{
+   padding: 200px;
+   color: white;
+   width: 600px;
+   margin: auto;
+}
+.navbar{
+    width: 100%;
+    background-color: rgba(255,255,255, 0);
+    padding: 20px 20px;
+    margin-top: 0;
+    overflow: hidden;
+    position: fixed;
+    transition: background 1s ,color 1s;
+}
+
+.navbar .logo{
+   float: left;
+}
+.navbar .logo img{
+   height: 50px;
+}
+.navbar ul{
+   position: relative;
+   left: 800px;
+   background-color: rgba(132, 91, 38 , 0);
+   /* float: right; */
+   list-style: none;
+}
+.navbar ul li{
+   float: left;
+   margin-left: 30px;
+   transition: color 1s;
+}
+.navbar ul li a:hover {
+   color: rgb(132, 91, 38);
+}
+button{
+   margin-right: 30px;
+   border: none;
+}
+.button1{
+   background-color: rgb(132, 91, 38);
+   color:white;
+   padding: 20px 20px;
+   border-radius: 4px;
+    font-weight: 600;
+}
+.button2{
+   background-color: rgba(132, 91, 38 , 0);
+   color: white;
+   padding: 20px 20px;
+   border-radius: 4px;
+   border: 2px solid white ;
+   font-weight: 600;
+}
+.button1:hover,.button2:hover{
+   background-color: white;
+   color: #000;
+}
+.space1{
+   clear: both;
+}
+.page2 li{
+   margin-bottom: 20px;
+}
+.page2{
+   padding: 50px;
+   margin: auto;
+}
+.page2 img{
+   width: 40%;
+   margin: 50px 30px;
+   border-radius: 6px;
+   float: left;
+}
+.page2 .who{
+   float: right;
+   width: 40%;
+   margin: 150px 30px 0 0;
+}
+.space2{
+   clear: both;
+} 
+.page3{
+   padding: 50px;
+   display: inline;
+}
+.page3 img{
+   width: 40%;
+   margin: 50px 100px;
+   border-radius: 6px;
+    float: right;
+}
+.our{
+   margin: 150px 0 0 100px;
+   width: 40%;
+   float: left;
+   display: inline;
+}
+.space3{
+   clear: both;
+} 
+.page4{
+   padding: 50px;
+   text-align: center ;
+}
+.imag1{
+   float: left;
+   width: 30%;
+   margin: 0 1.5%;
+   text-align: center;
+}
+.imag1 img{
+  width: 100%;
+  border: 8px;
+  margin-bottom: 20px;
+} 
+
+.space4{
+   clear: both;
+} 
+.page5{
+   padding: 50px;
+   display: inline;
+}
+.page5 iframe{
+   width: 35%;
+   margin: 50px 100px;
+   border-radius: 6px;
+   float: right;
+}
+.test1{
+   margin: 150px 0 0 100px;
+   width: 45%;
+   float: left;
+}
+.page5 li{
+  margin-bottom: 20px;
+}
+.space5{
+   clear: both;
+} 
+.page6{
+   padding: 50px;
+   text-align: center ;
+   /* background: url(./image/WhatsApp\ Image\ 2026-04-05\ at\ 10.08.36\ PM\ \(2\).jpeg) no-repeat center center;  */
+   background-color: rgba(50, 51, 51, 1);
+   z-index: 9;
+}
+.item{
+   float: left;
+   width: 20%;
+   color:#fff;
+   margin: 0 1.5% 20px;
+   text-align: center;
+   
+}
+.back{
+   background-color: rgba(50, 51, 51, 0.8);
+}
+.item li{
+   margin-bottom: 20px;
+}
+.item1{
+   padding: 20px;
+   border-radius: 8px;
+   position: relative;
+   background: url(./image/footer.png) no-repeat center center;
+   background-size: cover;
+   z-index: 1;
+}
+
+.item1::before{
+   content: "";
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(50, 51, 51, 0.8);
+   z-index: 1;
+}
+.item1 li{
+   position: relative;
+   z-index: 2;
+}
+.item li ,.item p{
+    color:#a29f9f;
+}
+.end{
+   color:#a29f9f;
+   width: 50%;
+   margin: auto;
+}
+
+
